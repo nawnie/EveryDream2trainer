@@ -7,7 +7,7 @@ bitsandbytes==0.41.1
 ftfy==6.1.1
 aiohttp==3.8.4
 tensorboard>=2.11.0
-protobuf==3.20.1
+protobuf==5.29.6
 pyre-extensions==0.0.29
 xformers==0.0.20
 pytorch-lightning==1.6.5
